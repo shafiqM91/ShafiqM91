@@ -2,7 +2,7 @@
 <h2>👨‍💻 Software Development & Python Learning Projects:</h2>
   
 - <b>Control flow & Logical OPerators Practice (Python-Beginner)</b>
-  - [Building a Treasure Island - Game Project](https://github.com/joshmadakor1/Algorithms-Practice)
+  - [Building a Treasure Island - Game Project](https://github.com/shafiqM91/Treasure-Island-Game-/tree/main)
  
 <h2>👨‍💻 Certifications:</h2>
 
