@@ -10,7 +10,7 @@ I've spent over ten years helping launch and scale tech startups in Uganda, incl
 - **SafeBoda:** led driver operations, then payments, and launched food delivery in under a month during lockdown
 - **Bolt:** grew driver supply and ran operations in the early years
 - **Jumia Uganda:** built an automated finance system from scratch
-- **Marjoz Farm:** co-founder, supplying fresh produce to Kampala kitchens
+- **Marjoz Farm:** founder, supplying fresh produce to Kampala kitchens
 - **ACE (African Clean Energy):** Regional Sales Manager, East Africa, today
 
 ## Projects
