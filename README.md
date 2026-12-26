@@ -19,7 +19,7 @@ I've spent over ten years helping launch and scale tech startups in Uganda, incl
 |---|---|---|
 | [Free AI learning plan](https://shafiqm91.github.io/ai-learning-plan/) | A 20-week plan with a prompt that fits it to your job. No coding needed | Free to use |
 | [Marjoz Farm website](https://github.com/shafiqM91/marjoz-farms-website) | Online grocery shop with an AI meal planner | Live |
-| Marjoz AI agents | A chief of staff, a growth agent and a finance agent that challenge each other's work | In use |
+| [Marjoz AI agents](https://github.com/shafiqM91/marjoz-ai-agents) | A chief of staff, a growth agent and a finance agent that challenge each other's work | In use |
 | [Marjoz field agent app](https://github.com/shafiqM91/marjoz-field-agent) | Phone app for sales agents: visits, orders, payments and sourcing | In development |
 
 **In 2027 I'm building one project a week and sharing it here.**
