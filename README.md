@@ -32,7 +32,7 @@ A common thread throughout my career has been building systems, teams and proces
 - **[Moove](https://moove.io):** City Manager. Launched vehicle financing operations in Uganda.
 - **SafeBoda:** Led driver operations and subsequently payments. Worked with an exceptional operations team that trained the fleet and launched food delivery in under three months during the lockdown.
 - **Bolt:** Helped grow driver supply and manage marketplace operations during the company's early years.
-- **Jumia Uganda:** First Finance Officer since launch. Built an automated financial system from scratch.
+- **Jumia Uganda:** Finance Accountant. Built an automated financial system from scratch.
 - **Pizza Hut Uganda:** Finance Officer. Developed experience in hospitality franchising, shipment costing, financial controls and general cost accounting.
 
 ### What connects these experiences?
