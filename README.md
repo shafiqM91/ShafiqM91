@@ -2,7 +2,7 @@
 
 I'm an operations and commercial management professional with over 10 years of experience launching, building and scaling technology-driven businesses across East and West Africa.
 
-I've worked with companies including Jumia, Bolt, SafeBoda and Moove, helping build operational systems, manage commercial growth, develop partnerships and navigate the complexities of operating across different markets.
+I've worked with companies including PizzaHut, Jumia, Bolt, SafeBoda, Moove.io and African Clean Energy, helping build operational systems, manage commercial growth, develop partnerships and navigate the complexities of operating across different markets.
 
 My interests sit at the intersection of **country operations, commercial strategy, business transformation and technology.** I'm particularly interested in building scalable operating models, improving business efficiency and using data and technology to solve real-world business challenges.
 
