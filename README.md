@@ -1,8 +1,16 @@
-# Hi, I'm Shafiq
+# Hi, I'm Shafiq Manafa
 
-I come from operations and sales. I've spent over ten years helping launch and scale impactful tech startups in Uganda, including Jumia, Bolt, SafeBoda and Moove. Now I'm learning to use AI on everyday business problems, sharing what works and what doesn't (or at least what I've failed at), and getting genuine expert feedback along the way.
+I'm an operations and commercial management professional with over 10 years of experience launching, building and scaling technology-driven businesses across East and West Africa.
 
-**You don't need an account to read anything here.** If something is wrong or missing, tell me, preferably on LinkedIn.
+I've worked with companies including Jumia, Bolt, SafeBoda and Moove, helping build operational systems, manage commercial growth, develop partnerships and navigate the complexities of operating across different markets.
+
+My interests sit at the intersection of **country operations, commercial strategy, business transformation and technology.** I'm particularly interested in building scalable operating models, improving business efficiency and using data and technology to solve real-world business challenges.
+
+Currently, I'm exploring how AI, automation and predictive analytics can improve commercial decision-making, streamline workflows and strengthen business operations.
+
+This repository documents my experiments, projects, lessons and ongoing learning as I explore practical applications of AI in business.
+
+Always learning, experimenting and building.
 
 **[Connect with me on LinkedIn](https://linkedin.com/in/sharfikmanafa)**
 
