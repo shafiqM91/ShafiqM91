@@ -1,28 +1,30 @@
 # Hi, I'm Shafiq
 
-I've spent over ten years helping launch and scale tech startups in Uganda, including Jumia, Bolt, SafeBoda and Moove. Now I build AI tools and automations for everyday business problems.
+I come from operations and sales. I've spent over ten years helping launch and scale tech startups in Uganda, including Jumia, Bolt, SafeBoda and Moove. Now I'm learning to use AI on everyday business problems, and sharing what works and what doesn't.
+
+**You don't need an account to read anything here.** If something is wrong or missing, tell me on LinkedIn.
 
 **[Connect with me on LinkedIn](https://linkedin.com/in/sharfikmanafa)**
+
+## Projects
+
+| Project | The problem | What it does | What to know |
+|---|---|---|---|
+| [Free AI learning plan](https://shafiqm91.github.io/ai-learning-plan/) | Most AI courses are made for everyone | You pick your goal, work, level and hours. It gives you a first project and an order to follow | Free. No coding needed |
+| [Three AI agents](https://github.com/shafiqM91/marjoz-ai-agents) | Leads, orders and invoices take hours of manual work | They prepare the work and question each other. People decide | In use. I started with five agents, which was too many |
+| [Shop with an AI meal planner](https://github.com/shafiqM91/marjoz-farms-website) | Planning a week of food and finding every ingredient takes time | Turns a week of meals into one grocery basket | Live. It once charged 16 trays for 16 eggs. Fixed |
+| [Field sales app](https://github.com/shafiqM91/marjoz-field-agent) | Customer visits get lost in notebooks and chats | Records visits, orders and payments in one place | In development. Doesn't work offline yet |
+
+**In 2027 I'm building one project a week and sharing it here.**
 
 ## Where I've worked
 
 - **[Moove](https://moove.io):** launched vehicle finance operations in Uganda as City Manager
-- **SafeBoda:** led driver operations, then payments, and launched food delivery in under a month during lockdown
+- **SafeBoda:** led driver operations, then payments. Had an awesome ops team that trained the fleet and launched food delivery in under 3 months during the lockdown
 - **Bolt:** grew driver supply and ran operations in the early years
 - **Jumia Uganda:** built an automated finance system from scratch
 - **Marjoz Farm:** founder, supplying fresh produce to Kampala kitchens
 - **ACE (African Clean Energy):** Regional Sales Manager, East Africa, today
-
-## Projects
-
-| Project | What it does | Status |
-|---|---|---|
-| [Free AI learning plan](https://shafiqm91.github.io/ai-learning-plan/) | A 20-week plan with a prompt that fits it to your job. No coding needed | Free to use |
-| [Marjoz Farm website](https://github.com/shafiqM91/marjoz-farms-website) | Online grocery shop with an AI meal planner | Live |
-| [Marjoz AI agents](https://github.com/shafiqM91/marjoz-ai-agents) | A chief of staff, a growth agent and a finance agent that challenge each other's work | In use |
-| [Marjoz field agent app](https://github.com/shafiqM91/marjoz-field-agent) | Phone app for sales agents: visits, orders, payments and sourcing | In development |
-
-**In 2027 I'm building one project a week and sharing it here.**
 
 ## How I work
 
